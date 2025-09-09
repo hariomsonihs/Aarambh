@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Viewer - Mobile Friendly</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>📄 PDF Viewer</h1>
+            <div class="controls">
+                <button id="prevBtn">◀</button>
+                <span id="pageInfo">1 / 1</span>
+                <button id="nextBtn">▶</button>
+                <button id="zoomOut">-</button>
+                <span id="zoomLevel">100%</span>
+                <button id="zoomIn">+</button>
+            </div>
+        </header>
+        
+        <div class="pdf-container">
+            <canvas id="pdfCanvas"></canvas>
+            <div id="loading">📄 PDF लोड हो रहा है...</div>
+        </div>
+        
+        <div class="upload-section">
+            <input type="file" id="fileInput" accept=".pdf" style="display: none;">
+            <button id="uploadBtn">📁 PDF अपलोड करें</button>
+            <p>या GitHub से sample PDF देखें:</p>
+            <button id="sampleBtn">📖 Sample PDF देखें</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
